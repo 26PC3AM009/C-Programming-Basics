@@ -12,3 +12,5 @@ I am a first-year B.Tech student.
 
 ## My Goal
 To learn programming and improve my coding skills.
+
+2. Factorial of a Number
